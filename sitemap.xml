@@ -259,38 +259,6 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- カテゴリページ（夏季レンタル検索） -->
-  <url>
-    <loc>https://rensaku.com/ice-machine-rental.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rensaku.com/refrigerator-rental.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rensaku.com/wbgt-meter-rental.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rensaku.com/spot-cooler-rental.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://rensaku.com/heat-stroke-prevention-rental.html</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
   <!-- コラム記事（夏季現場対策） -->
   <url>
     <loc>https://rensaku.com/column39.html</loc>

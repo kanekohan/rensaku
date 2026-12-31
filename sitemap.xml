@@ -85,12 +85,6 @@
 
   <!-- コラム記事（基本編） -->
   <url>
-    <loc>https://rensaku.com/column1.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://rensaku.com/column2.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -110,7 +104,7 @@
   </url>
   <url>
     <loc>https://rensaku.com/column-niche.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -152,37 +146,31 @@
   </url>
   <url>
     <loc>https://rensaku.com/column17.html</loc>
-    <lastmod>2026-06-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://rensaku.com/column18.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://rensaku.com/column19.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://rensaku.com/column20.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://rensaku.com/column21.html</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://rensaku.com/column22.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -265,20 +253,14 @@
 
   <!-- 新規コラム記事（2026年7月） -->
   <url>
-    <loc>https://rensaku.com/column43.html</loc>
+    <loc>https://rensaku.com/column46.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rensaku.com/column46.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://rensaku.com/column47.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -304,7 +286,7 @@
   <!-- 東京特化コラム -->
   <url>
     <loc>https://rensaku.com/tokyo-kakoifen-column.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
